@@ -25,5 +25,13 @@
     "prettier": "^3.10.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
+  },
+  "overrides": {
+    "@crxjs/vite-plugin": {
+      "node-html-parser": "^9.0.23"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
